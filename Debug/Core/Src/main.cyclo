@@ -1,0 +1,10 @@
+../Core/Src/main.c:97:6:CS43L22_WriteReg	1
+../Core/Src/main.c:104:6:CS43L22_Init	1
+../Core/Src/main.c:119:6:CS43L22_Beep	2
+../Core/Src/main.c:139:5:main	3
+../Core/Src/main.c:212:6:SystemClock_Config	3
+../Core/Src/main.c:263:13:MX_I2C1_Init	2
+../Core/Src/main.c:297:13:MX_I2S3_Init	2
+../Core/Src/main.c:326:13:MX_DMA_Init	1
+../Core/Src/main.c:344:13:MX_GPIO_Init	1
+../Core/Src/main.c:378:6:Error_Handler	1
